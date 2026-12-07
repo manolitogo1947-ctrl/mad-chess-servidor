@@ -1,0 +1,8 @@
+{
+  "name": "mad-chess-servidor",
+  "version": "1.0.0",
+  "description": "Servidor de salas (codigo de 4 letras) para jugar Mad Chess por internet",
+  "main": "servidor.js",
+  "scripts": { "start": "node servidor.js" },
+  "engines": { "node": ">=18" }
+}
